@@ -1,4 +1,4 @@
-# Sawasdee Thailand
+# TourThai
 
 A responsive Thailand trip planner and situational Thai coach using Next.js, TypeScript, Leaflet and Convex. The Chiang Mai demo is available at `/demo`.
 
